@@ -47,7 +47,7 @@ const { tryFetch } = require('./lib/try-fetch');
       expectedResponseFieldValue,
     });
 
-    core.debug('API request was successfull.');
+    core.debug('API request was successful.');
   } catch (error) {
     core.setFailed(error.message);
   }
